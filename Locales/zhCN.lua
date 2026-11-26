@@ -82,4 +82,13 @@ L["Bar Border"] = "条的边框"
 L["Borderless"] = "无边框"
 L["Borderer"] = "有边框"
 L["Thin"] = "细条"
-L["Draw the DragonUI rim border around the bars."] = "在条周围绘制 DragonUI rim 边框。"
+L["Draw the DragonUI rim border around the bars."] = "在条周围绘制 DragonUI 边框。"
+
+-------------------------------
+-- AzerothAdmin Skin Translation
+-------------------------------
+L["AzerothAdmin Skin"] = "AzerothAdmin 皮肤"
+L["DragonUI panels, borders and gold accents for AzerothAdmin."] = "把 AzerothAdmin 的窗口换成 DragonUI 的深色面板、细边框与金色点缀。"
+L["Enable AzerothAdmin Skin"] = "启用 AzerothAdmin 皮肤"
+L["Enable the DragonUI skin for AzerothAdmin."] = "启用 DragonUI 皮肤用于 AzerothAdmin。"
+L["Opacity of the AzerothAdmin windows."] = "AzerothAdmin 各窗口背景的不透明度。"

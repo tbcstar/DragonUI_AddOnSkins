@@ -41,6 +41,7 @@ SavedVariables.
 - **[WIM](https://warperia.com/addon-wotlk/wowinstantmessenger/)**
 - **[DBM](https://warperia.com/addon-wotlk/dbm-warmane/)**
 - **[BigWigs](https://warperia.com/addon-wotlk/bigwigs)**
+- **AzerothAdmin** (the GM tool; not on a download site, install it from this fork)
 
 
 ## Installation
@@ -68,6 +69,21 @@ Applying or removing a skin takes effect immediately;
 
 要恢复上游的多语言行为：从上游取回 `Locales/` 九种语言文件与 `Load_Locales.xml`，
 并把 `Core.lua` 里的 zhCN 换回 `DUI.GetActiveLocale()`。
+
+### AzerothAdmin 皮肤
+
+`Skins/AzerothAdmin/` 把 AzerothAdmin（GM 工具）的浅灰窗口换成 DragonUI 的深色面板：
+主窗口、两个弹窗与小菜单加 1px 描边，页签栏加深色底与金色下划线，标签页文字走强调色，
+按钮用 DragonUI 的深色按钮，标题与版本行改成金色与灰白。
+
+做法是**只改颜色**：AzerothAdmin 用 FrameLib 建帧时每个窗口、按钮恰好有一块纯色 BACKGROUND 纹理，
+皮肤直接给这些纹理 `SetVertexColor`，不动锚点、尺寸、脚本和存档；关掉开关时逐块还原原色
+（客户端答不上 `GetVertexColor` 时按 AzerothAdmin 自己的 style 复算）。
+所以插件自带的配色预设与这套皮肤可以共存；点「更新更改」或 `/reload` 之后皮肤会重新盖上。
+
+- 开关：DragonUI 设置 → 插件皮肤 → 「AzerothAdmin 皮肤」；首次登录且从未选过时自动打开。
+- 「背景不透明度」滑条调窗口底色，与 Details! 的同类滑条共用一套设置。
+- 在 `Skins/Load_Skins.xml` 里本皮肤排在其他皮肤之后。
 
 ## License
 

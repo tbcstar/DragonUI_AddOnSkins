@@ -18,4 +18,7 @@
   <!-- BigWigs retail Skin -->
   <Script file="BigWigs\BigWigs.lua"/>
 
+  <!-- AzerothAdmin (GM tool) DragonUI palette -->
+  <Script file="AzerothAdmin\AzerothAdmin.lua"/>
+
 </Ui>
