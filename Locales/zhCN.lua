@@ -1,4 +1,6 @@
-local L = LibStub("AceLocale-3.0-DragonUIAddOnSkins"):NewLocale("DragonUI_AddOnSkins", "zhCN", true)
+-- (CoA) This build carries the Simplified Chinese words alone: zhCN is the only locale registered and the default,
+-- so a client that answers enUS still gets Chinese. `silent` keeps a missing key from popping a UI error.
+local L = LibStub("AceLocale-3.0-DragonUIAddOnSkins"):NewLocale("DragonUI_AddOnSkins", "zhCN", true, true)
 if not L then return end
 
 -------------------------------
@@ -49,6 +51,11 @@ L["Enable the DragonUI skin for CompactRaidFrame."] = "启用 DragonUI 皮肤用
 -------------------------------
 -- WIM Skin Translation
 -------------------------------
+-- (CoA) these four are used by Skins\WIM\WIM.lua but were in no locale table at all
+L["WIM is not installed."] = "WIM 未安装。"
+L["WIM skin applied."] = "WIM 皮肤已应用。"
+L["Could not apply the skin - WIM is not ready yet."] = "无法应用皮肤 - WIM 尚未就绪。"
+L["Could not apply the skin - DragonUI is not ready yet."] = "无法应用皮肤 - DragonUI 尚未就绪。"
 L["WIM Skin"] = "WIM 皮肤"
 L["Retail metal frame for WIM whisper windows."] = "适用于 WIM 悄悄话窗口的零售金属边框。"
 L["Enable WIM Skin"] = "启用 WIM 皮肤"

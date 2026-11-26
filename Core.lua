@@ -8,14 +8,15 @@ local lower = string.lower
 
 _G.DragonUI_AddOnSkins = addon
 
+-- (CoA) Chinese only: this client answers enUS while its interface is Chinese, and DragonUI's own
+-- language choice must not pull this add-on back to English, so every lookup goes to the zhCN table
+-- (Locales/zhCN.lua registers it as the default one, and it is the only locale shipped).
 local _acl = LibStub("AceLocale-3.0-DragonUIAddOnSkins")
-local _localeMeta = { __index = _acl:GetLocale("DragonUI_AddOnSkins", "enUS") }
+local _localeMeta = { __index = _acl:GetLocale("DragonUI_AddOnSkins", "zhCN") }
 addon.L = setmetatable({}, _localeMeta)
 
 function addon.RefreshLocale()
-    local DUI = _G.DragonUI
-    local activeLocale = (DUI and DUI.GetActiveLocale and DUI.GetActiveLocale()) or "enUS"
-    _localeMeta.__index = _acl:GetLocale("DragonUI_AddOnSkins", activeLocale)
+    _localeMeta.__index = _acl:GetLocale("DragonUI_AddOnSkins", "zhCN")
 end
 
 -- One-shot snapshot of every addon the client knows about. Runs once, after

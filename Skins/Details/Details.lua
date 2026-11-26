@@ -577,7 +577,8 @@ local function skinTable()
 		author  = "DragonUI",
 		version = "1.0",
 		site    = "https://github.com/PentSec/DragonUI_AddOnSkins",
-		desc    = "DragonUI — retail damage-meter look, with art from retail's",
+		-- (CoA) Chinese only: this line is what Details itself shows for this skin.
+		desc    = "DragonUI 皮肤：零售风格的伤害计量表外观，美术取自零售版。",
 
 		micro_frames = { color = { white[1], white[2], white[3], white[4] }, font = "Arial Narrow", size = 10, textymod = 1 },
 		can_change_alpha_head = true,

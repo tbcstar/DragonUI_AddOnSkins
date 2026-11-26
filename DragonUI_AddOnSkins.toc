@@ -1,6 +1,6 @@
 ## Interface: 30300
-## Title: |cff1784d1DragonUI|r |cffffffffAddOnSkins|r
-## Notes: |cffcaf7faReskin Addons for DragonUI|r
+## Title: |cff1784d1DragonUI|r |cffffffff插件皮肤|r
+## Notes: |cffcaf7fa为 DragonUI 的各插件重新绘制皮肤|r
 ## Author: PentSec
 ## Version: 1.1.2
 ## SavedVariables: DragonUI_AddOnSkinsDB, DragonUI_AddOnSkinsSettings

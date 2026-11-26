@@ -57,6 +57,18 @@ Applying or removing a skin takes effect immediately;
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D5R327PO99)
 
+## 简体中文版说明（CoA 客户端）
+
+本分支只发行简体中文一种语言：
+
+- `Locales/` 只保留 `zhCN.lua`，并把它注册为默认语言表；`Core.lua` 的 `addon.L` 固定取 zhCN。
+  之所以要固定，是因为升天（Ascension / CoA）客户端 `GetLocale()` 回的是 `enUS`（界面本身是中文），
+  照原逻辑会一直落到英文表；DragonUI 自己的语言选择也不会再把本插件拉回英文。
+- 用到但原本不在任何语言表里的四句 WIM 提示已补齐中文；皮肤设置页的所有文本都走 `L[...]`。
+
+要恢复上游的多语言行为：从上游取回 `Locales/` 九种语言文件与 `Load_Locales.xml`，
+并把 `Core.lua` 里的 zhCN 换回 `DUI.GetActiveLocale()`。
+
 ## License
 
 MIT for project-authored code. Bundled third-party libraries keep their own
